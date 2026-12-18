@@ -1,0 +1,24 @@
+TECH · INSTALACIÓN EN LINUX (resumen; la guía completa está en 00_EMPIEZA_AQUI.pdf)
+====================================================================================
+
+Requisitos: Linux de 64 bits con glibc (Ubuntu 24.04 LTS es la referencia), x86-64 o ARM64; unos 3 GB libres;
+conexión a Internet; los programas básicos curl (o wget), tar y gzip (vienen en casi todas las distribuciones).
+No uses sudo para el instalador.
+
+1. Abre un terminal en esta carpeta (02_Linux).
+2. Ejecuta:   bash instalar_tech_linux.sh
+3. Espera (5–20 minutos) hasta ver:  INSTALACIÓN COMPLETADA. Todas las comprobaciones automáticas: PASS.
+4. Abre Jupyter:   bash ~/TECH_taller/abrir_jupyter_tech.sh
+5. En Jupyter abre «00_Comprobar_entorno_TECH.ipynb», ejecuta Run > Run All Cells y sigue sus indicaciones.
+   Debes ver: ENTORNO PREPARADO PARA LA CLASE.
+6. Guarda y cierra todo:   bash ~/TECH_taller/cerrar_tech.sh
+
+Si falta curl, tar o gzip, el instalador te dice el comando exacto para instalarlo (ese paso sí requiere sudo,
+porque es un programa del sistema). El instalador TECH en sí nunca usa sudo.
+
+Qué se instala y dónde:
+  ~/TECH_taller_entorno   programas (Python, Java, paquetes). No lo modifiques.
+  ~/TECH_taller           tu carpeta de trabajo: aquí pondrás los materiales de clase.
+Para desinstalar: borra esas dos carpetas.
+
+ESTADO DE ESTA MODALIDAD (V01): preparada; pendiente de verificación en un equipo Linux real por parte del profesorado.

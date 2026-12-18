@@ -1,0 +1,23 @@
+TECH · INSTALACIÓN EN macOS (resumen; la guía completa con imágenes está en 00_EMPIEZA_AQUI.pdf)
+==================================================================================================
+
+Requisitos: macOS 12 o posterior (Apple Silicon o Intel), unos 3 GB libres, conexión a Internet.
+No necesitas contraseña de administrador, Homebrew ni Xcode.
+
+1. Abre la aplicación Terminal (Cmd + Espacio, escribe Terminal, Intro).
+2. Escribe:  bash   (la palabra bash y un espacio; NO pulses Intro todavía).
+3. Arrastra el fichero «Instalar_TECH_macOS.command» de esta carpeta a la ventana del Terminal.
+4. Pulsa Intro. Espera (5–20 minutos según tu conexión) hasta ver:
+      INSTALACIÓN COMPLETADA. Todas las comprobaciones automáticas: PASS.
+5. Se abre en el Finder tu carpeta de trabajo «TECH_taller». Doble clic en «Abrir_Jupyter_TECH.command».
+6. En Jupyter abre «00_Comprobar_entorno_TECH.ipynb» y ejecuta Run > Run All Cells.
+   Sigue sus indicaciones (abrir Spark UI y responder «s»). Debes ver: ENTORNO PREPARADO PARA LA CLASE.
+7. Guarda y haz doble clic en «Cerrar_TECH.command». Listo.
+
+Qué se instala y dónde:
+  ~/TECH_taller_entorno   programas (Python, Java, paquetes). No lo modifiques.
+  ~/TECH_taller           tu carpeta de trabajo: aquí pondrás los materiales de clase.
+Nada más del sistema cambia. Para desinstalar: borra esas dos carpetas.
+
+Si macOS avisa de que no puede verificar el instalador al hacer doble clic, NO desactives ninguna protección:
+usa el método del Terminal (pasos 1–4), que no muestra ese aviso.

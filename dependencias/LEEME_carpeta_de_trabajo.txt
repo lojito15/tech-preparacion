@@ -1,0 +1,18 @@
+TECH · CARPETA DE TRABAJO (TECH_taller)
+=======================================
+
+Esta es tu carpeta de trabajo del taller TECH. La ha creado el instalador.
+
+· Abrir Jupyter ......... macOS: doble clic en «Abrir_Jupyter_TECH.command»
+                          Linux: bash abrir_jupyter_tech.sh
+· Cerrar Jupyter y Spark  macOS: doble clic en «Cerrar_TECH.command»
+                          Linux: bash cerrar_tech.sh
+· Comprobar el entorno .. abre 00_Comprobar_entorno_TECH.ipynb y ejecuta todas las celdas.
+
+El día de clase:
+  1. Descomprime aquí (dentro de TECH_taller) la carpeta de materiales que te entregue el profesor.
+  2. Abre Jupyter con el lanzador. Verás esa carpeta en la lista; entra y abre los cuadernos.
+  3. Si te pregunta por el kernel, elige «TECH (Python 3.13 · Spark 4.2.1)».
+
+No hace falta volver a instalar nada. Los programas están en otra carpeta (TECH_taller_entorno): no la modifiques.
+Al terminar, guarda (Ctrl+S / Cmd+S) y ejecuta «Cerrar_TECH». No dejes Jupyter ni Spark abiertos hasta la clase.
