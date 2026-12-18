@@ -1,0 +1,20 @@
+{
+  "name": "TECH · Preparación tecnológica V01",
+  "image": "mcr.microsoft.com/devcontainers/base:3.0.14-ubuntu24.04",
+  "hostRequirements": { "cpus": 2, "memory": "8gb", "storage": "32gb" },
+  "containerEnv": { "SPARK_LOCAL_IP": "127.0.0.1" },
+  "postCreateCommand": "bash 02_Linux/instalar_tech_linux.sh --codespaces",
+  "forwardPorts": [4040, 4041],
+  "portsAttributes": {
+    "4040": { "label": "Spark UI", "onAutoForward": "notify" },
+    "4041": { "label": "Spark UI (segunda sesión de Spark)", "onAutoForward": "notify" },
+    "8888": { "label": "Jupyter Notebook (opcional)", "onAutoForward": "notify" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"],
+      "settings": { "python.terminal.activateEnvironment": false }
+    },
+    "codespaces": { "openFiles": ["03_Codespaces/LEEME_Codespaces.md"] }
+  }
+}
